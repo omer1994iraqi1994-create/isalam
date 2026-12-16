@@ -1,0 +1,6 @@
+{
+  "name": "استيقظ للفجر",
+  "description": "تطبيق منبه صلاة الفجر التلقائي بأذان الفجر الكامل، حساب المواقيت بدقة، أذكار الاستيقاظ ومتابعة الالتزام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

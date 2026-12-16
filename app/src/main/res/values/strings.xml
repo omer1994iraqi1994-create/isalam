@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">استيقظ للفجر</string>
+    <string name="morning_phrase">حي على الصلاة، حي على الفلاح</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_tracker">المتابعة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="alarm_enabled">المنبه مفعّل</string>
+    <string name="alarm_disabled">المنبه متوقف</string>
+    <string name="enable_alarm">تفعيل منبه الفجر</string>
+    <string name="disable_alarm">إيقاف منبه الفجر</string>
+    <string name="next_fajr_adhan">وقت أذان الفجر القادم</string>
+    <string name="countdown_label">الوقت المتبقي للأذان</string>
+    <string name="wake_up_title">حان الآن وقت صلاة الفجر</string>
+    <string name="wake_up_subtitle">الصلاة خير من النوم</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+    <string name="snooze_5_min">غفوة ٥ دقائق</string>
+    <string name="notif_channel_alarm_name">منبه أذان الفجر</string>
+    <string name="notif_channel_alarm_desc">تنبيهات أذان الفجر الكاملة مع شاشة الاستيقاظ</string>
+    <string name="notif_channel_pre_name">التنبيه المسبق للفجر</string>
+    <string name="notif_channel_pre_desc">تذكير لطيف قبل حلول وقت أذان الفجر</string>
+</resources>
